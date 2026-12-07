@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 15:17:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:47:37 GMT</lastBuildDate>
+    <item>
+      <title>에어팟 맥스 2 후기 총정리: 장단점, 소니 WH-1000XM6 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/airpods-max-2/</link>
+      <guid>https://aestgav-maker.github.io/airpods-max-2/</guid>
+      <category>오디오</category>
+      <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+      <description>에어팟 맥스 2 실사용 후기를 모아 노이즈 캔슬링, 음질, 무게, 배터리 장단점을 정리하고 새로 나온 (RED) 에디션 가격과 소니 WH-1000XM6 비교까지 담았습니다.</description>
+    </item>
     <item>
       <title>다이슨 W1 펜슬워시 후기 총정리: 장단점, 1세대 펜슬워시 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/dyson-w1-pencilwash/</link>
@@ -158,14 +166,6 @@
       <category>노트북·태블릿</category>
       <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
       <description>갤럭시 탭 S12 울트라와 S12 플러스의 국내 가격과 스펙, 기자 체험기와 구매자 후기를 모아 화면, 무게, 배터리, S펜, 반사 방지 코팅 제거 같은 장단점을 정리하고 아이패드 프로 13형(M5)과 비교했습니다.</description>
-    </item>
-    <item>
-      <title>갤럭시 스마트태그3 후기 총정리: 장단점, 애플 에어태그 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/galaxy-smarttag3/</link>
-      <guid>https://aestgav-maker.github.io/galaxy-smarttag3/</guid>
-      <category>생활</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>갤럭시 스마트태그3 공개 후기와 삼성 공식 자료를 모아 가격, 크기, 60m 컴퍼스 뷰, 아이폰 연동 범위, 배터리까지 장단점을 정리하고 애플 에어태그 2세대와 가격과 기능을 비교해 누구에게 맞는지 알려 드립니다.</description>
     </item>
   </channel>
 </rss>
