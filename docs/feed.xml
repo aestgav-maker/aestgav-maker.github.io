@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 11:47:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:17:14 GMT</lastBuildDate>
+    <item>
+      <title>맥 미니 M6 후기 총정리: 장단점, M5 Pro 맥 미니 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/mac-mini-m6/</link>
+      <guid>https://aestgav-maker.github.io/mac-mini-m6/</guid>
+      <category>노트북·태블릿</category>
+      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+      <description>맥 미니 M6 실사용 후기를 모아 성능, 발열과 소음, 로컬 AI 활용, 149만 9,000원으로 오른 가격까지 장단점을 정리하고 M5 Pro 맥 미니와 비교했습니다.</description>
+    </item>
     <item>
       <title>에어팟 맥스 2 후기 총정리: 장단점, 소니 WH-1000XM6 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/airpods-max-2/</link>
@@ -158,14 +166,6 @@
       <category>스마트폰</category>
       <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
       <description>갤럭시 Z 폴드8을 한 달에서 두 달 넘게 쓴 구매자 후기와 국내 언론 리뷰를 모아 4:3 화면, 201g 무게, 배터리, 카메라, 발열, 스피커까지 장단점을 정리하고 아이폰 듀오와 가격·스펙을 비교했습니다.</description>
-    </item>
-    <item>
-      <title>갤럭시 탭 S12 울트라 후기 총정리: 장단점, 아이패드 프로 13형 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/galaxy-tab-s12/</link>
-      <guid>https://aestgav-maker.github.io/galaxy-tab-s12/</guid>
-      <category>노트북·태블릿</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>갤럭시 탭 S12 울트라와 S12 플러스의 국내 가격과 스펙, 기자 체험기와 구매자 후기를 모아 화면, 무게, 배터리, S펜, 반사 방지 코팅 제거 같은 장단점을 정리하고 아이패드 프로 13형(M5)과 비교했습니다.</description>
     </item>
   </channel>
 </rss>
