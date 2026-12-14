@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 00:57:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:37:50 GMT</lastBuildDate>
+    <item>
+      <title>니콘 Z70 후기 총정리: 장단점, 후지필름 X-H2 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/nikon-z70/</link>
+      <guid>https://aestgav-maker.github.io/nikon-z70/</guid>
+      <category>가전</category>
+      <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+      <description>12월 3일 공개된 니콘 Z70(바디 299만 원) 해외 사용기를 모아 4102만 화소, 손떨림 보정, 초당 120장 연사, 8K 영상, 배터리까지 장단점을 정리하고 Z50II·후지필름 X-H2·Z6III와 비교했습니다.</description>
+    </item>
     <item>
       <title>PS 포털 플레이어 후기 총정리: 장단점, 기존 PS 포털 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/ps-portal-player/</link>
@@ -158,14 +166,6 @@
       <category>스마트폰</category>
       <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
       <description>아이폰 18 프로·프로 맥스 실사용 후기와 국내 리뷰를 모아 가격, 가변 조리개 카메라, 배터리, 발열, 무게, 패닉풀 이슈까지 장단점을 정리하고 갤럭시 S26 울트라와 비교했습니다.</description>
-    </item>
-    <item>
-      <title>새 아이패드 미니(OLED, A20 Pro) 후기 총정리: 장단점, 이전 아이패드 미니(A17 Pro) 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/ipad-mini-oled/</link>
-      <guid>https://aestgav-maker.github.io/ipad-mini-oled/</guid>
-      <category>노트북·태블릿</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>OLED와 A20 Pro를 넣은 새 아이패드 미니의 국내 가격과 출시 정보, 엔가젯·맥월드·기즈모도 리뷰를 모아 화면, 60Hz, 스피커, 배터리, 성능 장단점을 정리하고 이전 A17 Pro 모델과 비교했습니다.</description>
     </item>
   </channel>
 </rss>
