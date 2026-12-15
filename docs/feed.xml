@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 13:37:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:04:38 GMT</lastBuildDate>
+    <item>
+      <title>샤오미 클립 이어폰 후기 총정리: 장단점, 갤럭시 버즈 온 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/xiaomi-clip/</link>
+      <guid>https://aestgav-maker.github.io/xiaomi-clip/</guid>
+      <category>오디오</category>
+      <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+      <description>12월 10일 국내 출시된 샤오미 클립 이어폰(18만 8천 원) 해외 사용기 3건을 모아 착용감, 음질, 소리 새는 정도, 통화 품질, 배터리까지 장단점을 정리하고 갤럭시 버즈 온과 비교했습니다.</description>
+    </item>
     <item>
       <title>니콘 Z70 후기 총정리: 장단점, 후지필름 X-H2 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/nikon-z70/</link>
@@ -158,14 +166,6 @@
       <category>스마트폰</category>
       <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
       <description>애플 첫 폴더블 아이폰 듀오 실사용 후기와 외신 평가를 모아 가격, 앱 최적화, 멀티태스킹, 배터리, 내구성까지 장단점을 정리하고 갤럭시 Z 폴드8과 비교했습니다.</description>
-    </item>
-    <item>
-      <title>아이폰 18 프로 / 18 프로 맥스 후기 총정리: 장단점, 갤럭시 S26 울트라 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/iphone-18-pro/</link>
-      <guid>https://aestgav-maker.github.io/iphone-18-pro/</guid>
-      <category>스마트폰</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>아이폰 18 프로·프로 맥스 실사용 후기와 국내 리뷰를 모아 가격, 가변 조리개 카메라, 배터리, 발열, 무게, 패닉풀 이슈까지 장단점을 정리하고 갤럭시 S26 울트라와 비교했습니다.</description>
     </item>
   </channel>
 </rss>
