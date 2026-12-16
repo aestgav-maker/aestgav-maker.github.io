@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 04:04:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:46:25 GMT</lastBuildDate>
+    <item>
+      <title>샤오미 워치 S5 41mm 후기 총정리: 장단점, 갤럭시 워치9 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/xiaomi-watch-s5-41mm/</link>
+      <guid>https://aestgav-maker.github.io/xiaomi-watch-s5-41mm/</guid>
+      <category>웨어러블</category>
+      <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+      <description>12월 10일 국내 출시된 샤오미 워치 S5 41mm(30만 8천 원) 해외 사용기 3건을 모아 크기와 착용감, 화면, 배터리, 결제 기능까지 장단점을 정리하고 갤럭시 워치9 40mm와 비교했습니다.</description>
+    </item>
     <item>
       <title>샤오미 클립 이어폰 후기 총정리: 장단점, 갤럭시 버즈 온 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/xiaomi-clip/</link>
@@ -158,14 +166,6 @@
       <category>노트북·태블릿</category>
       <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
       <description>11월 6일 국내 출시된 M6 맥북 프로 14와 터치 PROLED XDR 맥북 프로의 가격, 성능, 배터리, 화면, 터치에 대한 외신 리뷰를 모아 장단점을 정리하고 이전 M5 맥북 프로와 비교했습니다.</description>
-    </item>
-    <item>
-      <title>아이폰 듀오 후기 총정리: 장단점, 갤럭시 Z 폴드8 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/iphone-duo/</link>
-      <guid>https://aestgav-maker.github.io/iphone-duo/</guid>
-      <category>스마트폰</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>애플 첫 폴더블 아이폰 듀오 실사용 후기와 외신 평가를 모아 가격, 앱 최적화, 멀티태스킹, 배터리, 내구성까지 장단점을 정리하고 갤럭시 Z 폴드8과 비교했습니다.</description>
     </item>
   </channel>
 </rss>
