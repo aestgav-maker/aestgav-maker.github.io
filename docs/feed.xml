@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 12:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:42:20 GMT</lastBuildDate>
+    <item>
+      <title>칸쵸 초코호빵 후기 총정리: 장단점, 삼립 호빵 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/kancho-choco-hoppang/</link>
+      <guid>https://aestgav-maker.github.io/kancho-choco-hoppang/</guid>
+      <category>생활</category>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+      <description>주문이 생산량의 10배 몰린 롯데웰푸드 칸쵸 초코호빵. 구매자 후기를 모아 맛과 식감, 데우는 법, 장단점을 정리하고 칸쵸 옥수수호빵, 삼립 호빵과 비교했습니다.</description>
+    </item>
     <item>
       <title>샤오미 워치 S5 41mm 후기 총정리: 장단점, 갤럭시 워치9 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/xiaomi-watch-s5-41mm/</link>
@@ -158,14 +166,6 @@
       <category>가전</category>
       <pubDate>Tue, 10 Nov 2026 22:00:00 GMT</pubDate>
       <description>다이슨 r3 뉴로비 스팟앤스크럽 UV 로봇청소기 후기를 모아 UV 얼룩 감지, 흡입력, 물걸레, 소음, 크기까지 장단점을 정리하고 로보락 S10 맥스V 울트라와 비교했습니다.</description>
-    </item>
-    <item>
-      <title>맥북 프로 M6 후기 총정리: 장단점, M5 맥북 프로 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/macbook-pro-m6/</link>
-      <guid>https://aestgav-maker.github.io/macbook-pro-m6/</guid>
-      <category>노트북·태블릿</category>
-      <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-      <description>11월 6일 국내 출시된 M6 맥북 프로 14와 터치 PROLED XDR 맥북 프로의 가격, 성능, 배터리, 화면, 터치에 대한 외신 리뷰를 모아 장단점을 정리하고 이전 M5 맥북 프로와 비교했습니다.</description>
     </item>
   </channel>
 </rss>
