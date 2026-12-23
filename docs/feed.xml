@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 01:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:11:19 GMT</lastBuildDate>
+    <item>
+      <title>다이소 하이넥 패딩 조끼 후기 총정리: 장단점, 유니클로 퍼프테크 베스트 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/daiso-high-neck-padded-vest/</link>
+      <guid>https://aestgav-maker.github.io/daiso-high-neck-padded-vest/</guid>
+      <category>생활</category>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+      <description>전 사이즈 품절이 났던 다이소 5,000원 남성용 하이넥 패딩 조끼. 다이소몰 구매자 후기와 커뮤니티 반응을 모아 보온성, 두께, 사이즈, 마감 장단점을 정리하고 유니클로 퍼프테크 베스트와 비교했습니다.</description>
+    </item>
     <item>
       <title>노이즈 마스터버즈 맥스 후기 총정리: 장단점, 소니 WH-CH720N 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/noise-master-buds-max/</link>
@@ -158,14 +166,6 @@
       <category>웨어러블</category>
       <pubDate>Fri, 13 Nov 2026 22:00:00 GMT</pubDate>
       <description>샤오미 스마트밴드 11(미밴드 11) 사용 후기를 모아 착용감, 화면 밝기, 배터리, GPS, 알림까지 장단점을 정리하고 미밴드 10, 갤럭시 핏3와 비교했습니다. 가격은 7만 6,800원부터입니다.</description>
-    </item>
-    <item>
-      <title>보스 노이즈 캔슬링 유선 이어버드 후기 총정리: 장단점, 에어팟 프로 3 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/bose-nc-wired-earbuds/</link>
-      <guid>https://aestgav-maker.github.io/bose-nc-wired-earbuds/</guid>
-      <category>오디오</category>
-      <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
-      <description>보스 노이즈 캔슬링 유선 이어버드 실사용 후기를 모아 노이즈 캔슬링, 음질, 음량, 통화, 줄 마찰음까지 장단점을 정리하고 에어팟 프로 3와 비교했습니다. 가격은 10만 9,000원입니다.</description>
     </item>
   </channel>
 </rss>
