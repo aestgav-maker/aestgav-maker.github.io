@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 13:11:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:15:50 GMT</lastBuildDate>
+    <item>
+      <title>다이소 무선 전동 청소솔 후기 총정리: 장단점, 디클 원샷스핀 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/daiso-cordless-spin-scrubber/</link>
+      <guid>https://aestgav-maker.github.io/daiso-cordless-spin-scrubber/</guid>
+      <category>생활</category>
+      <pubDate>Sat, 26 Dec 2026 22:00:00 GMT</pubDate>
+      <description>나오자마자 품절된 다이소 5,000원 무선 전동 청소솔. 다이소몰 구매자 후기를 모아 세정력, 소음, 배터리 장단점을 정리하고 헤드 2종 기존 제품, 3만 원대 디클 원샷스핀과 비교했습니다.</description>
+    </item>
     <item>
       <title>다이소 하이넥 패딩 조끼 후기 총정리: 장단점, 유니클로 퍼프테크 베스트 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/daiso-high-neck-padded-vest/</link>
@@ -158,14 +166,6 @@
       <category>노트북·태블릿</category>
       <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
       <description>11월 6일 출시된 M6 아이맥 후기를 모아 성능, 화면, 메모리·저장공간, 가격까지 장단점을 정리하고 맥 미니 M6와 비교했습니다. 국내 가격은 249만 원부터입니다.</description>
-    </item>
-    <item>
-      <title>샤오미 스마트밴드 11 후기 총정리: 장단점, 갤럭시 핏3 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/xiaomi-smart-band-11/</link>
-      <guid>https://aestgav-maker.github.io/xiaomi-smart-band-11/</guid>
-      <category>웨어러블</category>
-      <pubDate>Fri, 13 Nov 2026 22:00:00 GMT</pubDate>
-      <description>샤오미 스마트밴드 11(미밴드 11) 사용 후기를 모아 착용감, 화면 밝기, 배터리, GPS, 알림까지 장단점을 정리하고 미밴드 10, 갤럭시 핏3와 비교했습니다. 가격은 7만 6,800원부터입니다.</description>
     </item>
   </channel>
 </rss>
