@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 09:15:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:52:41 GMT</lastBuildDate>
+    <item>
+      <title>CU 피스타치오 머랭롤 후기 총정리: 장단점, 새들러하우스 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/cu-pistachio-meringue-roll/</link>
+      <guid>https://aestgav-maker.github.io/cu-pistachio-meringue-roll/</guid>
+      <category>생활</category>
+      <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+      <description>사흘 만에 1만 개 팔린 CU 피스타치오 머랭롤(4,900원). 기자 시식기와 구매자 후기를 모아 맛, 식감, 단맛, 장단점을 정리하고 새들러하우스, 세븐일레븐 딸기머랭롤과 비교했습니다.</description>
+    </item>
     <item>
       <title>다이소 무선 전동 청소솔 후기 총정리: 장단점, 디클 원샷스핀 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/daiso-cordless-spin-scrubber/</link>
@@ -158,14 +166,6 @@
       <category>노트북·태블릿</category>
       <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
       <description>로지텍 첫 접이식 마우스 모비 폴드의 실사용 후기를 모아 휴대성, 그립감, 터치 스크롤, 소음까지 장단점을 정리하고 MX 애니웨어 3S와 비교했습니다.</description>
-    </item>
-    <item>
-      <title>아이맥 M6 후기 총정리: 장단점, 맥 미니 M6 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/imac-m6/</link>
-      <guid>https://aestgav-maker.github.io/imac-m6/</guid>
-      <category>노트북·태블릿</category>
-      <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
-      <description>11월 6일 출시된 M6 아이맥 후기를 모아 성능, 화면, 메모리·저장공간, 가격까지 장단점을 정리하고 맥 미니 M6와 비교했습니다. 국내 가격은 249만 원부터입니다.</description>
     </item>
   </channel>
 </rss>
