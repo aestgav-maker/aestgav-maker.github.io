@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 00:06:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:23:33 GMT</lastBuildDate>
+    <item>
+      <title>다이소 여행용 미니 판 고데기 후기 총정리: 장단점, 유닉스 테이크아웃2 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/daiso-travel-mini-flat-iron/</link>
+      <guid>https://aestgav-maker.github.io/daiso-travel-mini-flat-iron/</guid>
+      <category>가전</category>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+      <description>12월 28일 다시 입고된 다이소 5,000원 여행용 미니 판 고데기. 다이소몰 구매자 후기를 모아 열 세기, 예열, 고장 같은 장단점을 정리하고 다이소 휴대용 판 고데기, 유닉스 테이크아웃2와 비교했습니다.</description>
+    </item>
     <item>
       <title>낫싱 이어 노트 후기 총정리: 장단점, 플라우드 원 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/nothing-ear-note/</link>
@@ -158,14 +166,6 @@
       <category>스마트폰</category>
       <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
       <description>샤오미 18 프로 맥스 국내 출시! 209만 9천 원 가격, 후면 디스플레이, 2억 화소 듀얼 카메라, 배터리 실사용 후기를 모아 장단점을 정리하고 갤럭시 S26 울트라, 아이폰 18 프로 맥스와 비교했습니다.</description>
-    </item>
-    <item>
-      <title>삼성 AI 안경(인텔리전트 아이웨어) 후기 총정리: 장단점, 메타 레이밴 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/samsung-intelligent-eyewear/</link>
-      <guid>https://aestgav-maker.github.io/samsung-intelligent-eyewear/</guid>
-      <category>웨어러블</category>
-      <pubDate>Mon, 16 Nov 2026 22:00:00 GMT</pubDate>
-      <description>사전 예약 몇 시간 만에 품절된 삼성·구글·젠틀몬스터 AI 안경 인텔리전트 아이웨어. 가격과 스펙, 미리 써 본 기자들의 체험 후기, 장단점, 메타 레이밴 비교, 살지 말지까지 정리했습니다.</description>
     </item>
   </channel>
 </rss>
