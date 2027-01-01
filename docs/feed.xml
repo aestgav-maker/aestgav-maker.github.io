@@ -6,7 +6,15 @@
     <description>화제의 신제품, 먼저 써 본 사람들의 후기와 공식 자료를 모아 장단점과 비교까지 한눈에 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://aestgav-maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 00:23:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:59 GMT</lastBuildDate>
+    <item>
+      <title>LG 퓨리케어 하이드로타워 맥스 후기 총정리: 장단점, 발뮤다 레인 비교, 살까 말까</title>
+      <link>https://aestgav-maker.github.io/lg-puricare-hydrotower-max/</link>
+      <guid>https://aestgav-maker.github.io/lg-puricare-hydrotower-max/</guid>
+      <category>가전</category>
+      <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+      <description>LG 퓨리케어 하이드로타워 맥스 실사용 후기를 모아 가습 성능, 소음, 세척, 필터 비용까지 장단점을 정리하고 기존 하이드로타워, 발뮤다 레인과 비교했습니다. 239만 원 값을 할지 살까 말까 고민된다면 확인해 보세요.</description>
+    </item>
     <item>
       <title>다이소 여행용 미니 판 고데기 후기 총정리: 장단점, 유닉스 테이크아웃2 비교, 살까 말까</title>
       <link>https://aestgav-maker.github.io/daiso-travel-mini-flat-iron/</link>
@@ -158,14 +166,6 @@
       <category>생활</category>
       <pubDate>Fri, 20 Nov 2026 22:00:00 GMT</pubDate>
       <description>품절 대란이 난 3,000원 다이소 1인용 도기 밥솥 후기를 모아 밥맛, 조리 시간, 넘침, 무게, 불량 문제까지 장단점을 정리하고 즉석밥, 미니 전기밥솥과 비교했습니다.</description>
-    </item>
-    <item>
-      <title>샤오미 18 프로 맥스 후기 총정리: 장단점, 갤럭시 S26 울트라 비교, 살까 말까</title>
-      <link>https://aestgav-maker.github.io/xiaomi-18-pro-max/</link>
-      <guid>https://aestgav-maker.github.io/xiaomi-18-pro-max/</guid>
-      <category>스마트폰</category>
-      <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-      <description>샤오미 18 프로 맥스 국내 출시! 209만 9천 원 가격, 후면 디스플레이, 2억 화소 듀얼 카메라, 배터리 실사용 후기를 모아 장단점을 정리하고 갤럭시 S26 울트라, 아이폰 18 프로 맥스와 비교했습니다.</description>
     </item>
   </channel>
 </rss>
